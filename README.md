@@ -4,11 +4,6 @@
 👩🏽 Pronouns: she/her\
 👩‍🎓 ASU Undergrad student, Technical Communication major\
 🌱 Currently learning HTML & CSS\
-💖 Rock climber, gamer, metalhead
-
-## Find Me On...
- - [LinkedIn](http://www.linkedin.com/in/ecommercerachel)
- - [Slack](https://asu.enterprise.slack.com/team/WFHTA3FHB)
 
 
 <!--
