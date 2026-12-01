@@ -3,7 +3,7 @@
 ## About Me
 👩🏽 Pronouns: she/her\
 👩‍🎓 ASU Undergrad student, Technical Communication major\
-🌱 Currently learning HTML & CSS\
+🌱 Currently learning HTML & CSS
 
 
 <!--
